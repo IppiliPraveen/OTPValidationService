@@ -1,4 +1,4 @@
-package com.praveen.spring.vo;
+package com.dolphine.otpvalidation.vo;
 
 import java.time.LocalDateTime;
 

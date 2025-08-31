@@ -1,4 +1,4 @@
-package com.praveen.spring.utils;
+package com.dolphine.otpvalidation.utils;
 
 public class EmailConstants {
 	

@@ -1,4 +1,4 @@
-package com.praveen.spring.controller;
+package com.dolphine.otpvalidation.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -6,10 +6,10 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.praveen.spring.service.EmailSenderService;
-import com.praveen.spring.vo.EmailOTPRequestVO;
-import com.praveen.spring.vo.EmailOTPValidationVO;
-import com.praveen.spring.vo.OTPVO;
+import com.dolphine.otpvalidation.service.EmailSenderService;
+import com.dolphine.otpvalidation.vo.EmailOTPRequestVO;
+import com.dolphine.otpvalidation.vo.EmailOTPValidationVO;
+import com.dolphine.otpvalidation.vo.OTPVO;
 
 @RestController
 @RequestMapping("api/otp/email")

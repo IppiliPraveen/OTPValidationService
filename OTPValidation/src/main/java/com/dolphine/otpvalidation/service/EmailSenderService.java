@@ -1,4 +1,4 @@
-package com.praveen.spring.service;
+package com.dolphine.otpvalidation.service;
 
 import java.time.LocalDateTime;
 import java.util.Random;
@@ -10,11 +10,11 @@ import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.stereotype.Service;
 
-import com.praveen.spring.entity.OTP;
-import com.praveen.spring.repository.EmailOTPValidationRepository;
-import com.praveen.spring.utils.EmailConstants;
-import com.praveen.spring.vo.EmailOTPValidationVO;
-import com.praveen.spring.vo.OTPVO;
+import com.dolphine.otpvalidation.entity.OTP;
+import com.dolphine.otpvalidation.repository.EmailOTPValidationRepository;
+import com.dolphine.otpvalidation.utils.EmailConstants;
+import com.dolphine.otpvalidation.vo.EmailOTPValidationVO;
+import com.dolphine.otpvalidation.vo.OTPVO;
 
 @Service
 public class EmailSenderService {

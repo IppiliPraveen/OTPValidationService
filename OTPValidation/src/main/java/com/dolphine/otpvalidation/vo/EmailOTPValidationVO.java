@@ -1,4 +1,4 @@
-package com.praveen.spring.vo;
+package com.dolphine.otpvalidation.vo;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,12 +7,10 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class EmailOTPRequestVO {
+public class EmailOTPValidationVO {
 	
-	private String toMail;
+	private String email;
 	
-    private String subject;
-    
-    private String body;
+	private String otp;
 
 }
