@@ -4,11 +4,11 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 
-@SpringBootApplication(scanBasePackages = {"com.praveen"})
+@SpringBootApplication(scanBasePackages = {"com.dolphine"})
 //@EnableJpaRepositories(basePackages = "com.praveen.spring.repository")
-public class PraveenSpringApplication {
+public class OTPSpringApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PraveenSpringApplication.class, args);
+		SpringApplication.run(OTPSpringApplication.class, args);
 	}
 }
